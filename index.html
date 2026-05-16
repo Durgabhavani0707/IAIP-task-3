@@ -1,0 +1,100 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Temperature Converter</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <div class="top">
+
+        <div class="icon">
+            🌡️
+        </div>
+
+        <h1>Temperature Converter</h1>
+
+        <p>
+            Convert between Celsius, Fahrenheit & Kelvin
+        </p>
+
+    </div>
+
+    <div class="middle">
+
+        <input
+        type="number"
+        id="tempInput"
+        placeholder="Enter Temperature">
+
+        <div class="select-box">
+
+            <select id="conversionType">
+
+                <option value="cToF">
+                    Celsius → Fahrenheit
+                </option>
+
+                <option value="fToC">
+                    Fahrenheit → Celsius
+                </option>
+
+                <option value="cToK">
+                    Celsius → Kelvin
+                </option>
+
+                <option value="kToC">
+                    Kelvin → Celsius
+                </option>
+
+                <option value="fToK">
+                    Fahrenheit → Kelvin
+                </option>
+
+                <option value="kToF">
+                    Kelvin → Fahrenheit
+                </option>
+
+            </select>
+
+        </div>
+
+        <button onclick="convertTemperature()">
+            Convert Temperature
+        </button>
+
+    </div>
+
+    <div class="bottom">
+
+        <div class="result-box">
+
+            <h2 id="result">
+                -- °
+            </h2>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
